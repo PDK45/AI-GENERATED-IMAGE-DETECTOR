@@ -1,0 +1,17 @@
+# Ignore the virtual environment (IMPORTANT)
+venv/
+
+# Ignore python compiled files
+__pycache__/
+*.pyc
+
+# Ignore generated outputs (Optional: keep if you want to save them)
+outputs/
+sample_images/
+
+# Ignore large model weights (GitHub rejects files > 100MB)
+# If your models folder has huge files, uncomment the line below:
+# models/
+
+# Ignore system files
+.DS_Store
